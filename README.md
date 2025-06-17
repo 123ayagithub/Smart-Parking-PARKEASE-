@@ -10,6 +10,8 @@ An intelligent Android application for smart parking management.
 - User rating system for parking locations
 
 ## 📱 Screenshots
+![App Screenshot](parkapp.png)
+
 
 
 ## 🔧 Technologies Used
